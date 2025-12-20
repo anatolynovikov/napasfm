@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { src: 'music/Мусарской шоп.mp3', title: 'Мусарской шоп', artist: 'НАПАС ФМ ОРИДЖИНАЛ' },
         { src: 'music/Асаф колпак.mp3', title: 'Асаф колпак', artist: 'НАПАС ФМ ОРИДЖИНАЛ' },
         { src: 'music/Напасик.mp3', title: 'Напасик', artist: 'НАПАС ФМ ОРИДЖИНАЛ' },
+        { src: 'music/kz baby.mp3', title: 'KZ BABY', artist: 'НАПАС ФМ ОРИДЖИНАЛ' },
         // Добавьте сюда другие ваши треки в формате { src: 'путь/к/файлу.mp3', title: 'Название', artist: 'Исполнитель' }
     ];
 
